@@ -1,14 +1,5 @@
 [
 	{
-		"name": "Twoja Oferta",
-		"description": {
-			"pl": "Nowoczesny i rozbudowany portal z ogłoszeniami online oparty o skrypt Notice3. Pracuje na Symfony i Vue",
-			"en": "A modern portal with online classifieds based on the Notice3 script. It operates on Symfony and the Vue framework"
-		},
-		"url": "twojaoferta.com.pl",
-		"image": "twojaoferta.jpg"
-	},
-	{
 		"name": "Kody Rabatowe Nasze Miasto",
 		"description": {
 			"pl": "Strona z aktualnymi kodami rabatowymi i promocjami w sklepach. Oparty o Symfony i VUE",
@@ -45,24 +36,6 @@
 		"image": "cargoos.jpg"
 	},
 	{
-		"name": "Shop&Go",
-		"description": {
-			"pl": "Katalog odzieży, obuwia i dodatków modowych. Agregator produktów ze sklepów online. Oparty na Symfony i VUE",
-			"en": "Catalog of clothing, footwear and fashion accessories. Aggregator of products from online stores. Powered by Symfony and VUE"
-		},
-		"url": "shopngo.pl",
-		"image": "shopngo.jpg"
-	},
-	{
-		"name": "Mieszkania w stylu",
-		"description": {
-			"pl": "Portal z ogłoszeniami nieruchomości ze zintegrowanym blogiem",
-			"en": "A real estate classifieds portal with an integrated blog"
-		},
-		"url": "mieszkaniawstylu.pl",
-		"image": "mieszkaniawstylu.jpg"
-	},
-	{
 		"name": "MAX Plus KALISZ",
 		"description": {
 			"pl": "Strona wielobranżowej firmy z Kalisza świadczącej usługi rachunkowe oraz poligraficzne (agencja reklamowa)",
@@ -70,15 +43,6 @@
 		},
 		"url": "maxplus.kalisz.pl",
 		"image": "maxplus.jpg"
-	},
-	{
-		"name": "Mateusz Rzetecki",
-		"description": {
-			"pl": "Portfolio eksperta SEO wraz z jego blogiem. Oparte o PHP + Twig3",
-			"en": "The portfolio of an SEO expert along with his blog. Based on PHP and Twig"
-		},
-		"url": "mrzetecki.com",
-		"image": "mrzetecki.jpg"
 	},
 	{
 		"name": "Fundacja Przystań",
@@ -160,15 +124,6 @@
 		},
 		"url": "motobryki.pl",
 		"image": "motobryki.jpg"
-	},
-	{
-		"name": "Targowisko",
-		"description": {
-			"pl": "Platforma ogloszeń lokalnych i ogólnopolskich oparta o skrypt ogłoszeniowy Notice3",
-			"en": "A platform for local and nationwide classifieds based on the Notice3 script"
-		},
-		"url": "targowisko.org",
-		"image": "targowisko.jpg"
 	},
 	{
 		"name": "Myroxylon",
