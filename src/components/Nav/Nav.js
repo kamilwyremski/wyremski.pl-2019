@@ -38,7 +38,7 @@ const Nav = ({ language, component, meta, alternate_slug }) => {
 
     let nav_link_delay = 1;
     document.querySelectorAll("#navbar--menu .hide").forEach((link) => {
-      const timeout = setTimeout(() => {
+      setTimeout(() => {
         link.classList.remove("hide");
       }, 200 * nav_link_delay);
 
