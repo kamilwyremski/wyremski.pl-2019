@@ -1,5 +1,14 @@
 [
 	{
+		"name": "NOTOTU.pl",
+		"description": {
+			"pl": "Serwis internetowy z ofertami, miejscami i ludźmi wartymi odkrycia, stworzony by inspirować użytkowników na co dzień. Oparty o Symfony i VUE",
+			"en": "A portal featuring places, offers, and people worth discovering, designed to inspire users every day. Built on Symfony and VUE"
+		},
+		"url": "nototu.pl",
+		"image": "nototu.jpg"
+	},
+	{
 		"name": "Kody Rabatowe Nasze Miasto",
 		"description": {
 			"pl": "Strona z aktualnymi kodami rabatowymi i promocjami w sklepach. Oparty o Symfony i VUE",
