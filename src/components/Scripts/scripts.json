@@ -1,66 +1,58 @@
 [
 	{
-		"name" : "NOTICE3",
-		"url" : "notice3",
-		"description" : {
-			"pl" : "Notice3 to nowoczesny skrypt dla strony internetowej z ogłoszeniami online",
-			"en" : "Notice3 is a modern script for an online classifieds website"
+		"name": "NOTICE3",
+		"url": "notice3",
+		"description": {
+			"pl": "Notice3 to nowoczesny skrypt dla strony internetowej z ogłoszeniami online",
+			"en": "Notice3 is a modern script for an online classifieds website"
 		}
 	},
 	{
-		"name" : "DEMOTY2",
-		"url" : "demoty2",
-		"description" : {
-			"pl" : "Demoty2 to skrypt dla strony pozwalającej tworzyć demotywatory, demoty oraz memy",
-			"en" : "Demoty2 is a script for a website with demotivators, demots, and memes"
+		"name": "DEMOTY2",
+		"url": "demoty2",
+		"description": {
+			"pl": "Demoty2 to skrypt dla strony pozwalającej tworzyć demotywatory, demoty oraz memy",
+			"en": "Demoty2 is a script for a website with demotivators, demots, and memes"
 		}
 	},
 	{
-		"name" : "MOTONOTICE",
-		"url" : "motonotice",
-		"description" : {
-			"pl" : "MOTONOTICE to skrypt dla strony www z ogłoszeniami z branży motoryzacyjnej",
-			"en" : "MOTONOTICE is a script for a website with classifieds from the automotive industry"
+		"name": "MOTONOTICE",
+		"url": "motonotice",
+		"description": {
+			"pl": "MOTONOTICE to skrypt dla strony www z ogłoszeniami z branży motoryzacyjnej",
+			"en": "MOTONOTICE is a script for a website with classifieds from the automotive industry"
 		}
 	},
 	{
-		"name" : "HOLMES2",
-		"url" : "holmes2",
-		"description" : {
-			"pl" : "Holmes2 to skrypt stron internetowych z bazą nieruchomości, dla osób prywatnych lub agencji real estate",
-			"en" : "Holmes2 is a real estate website for small or large real estate agencies"
+		"name": "HOLMES2",
+		"url": "holmes2",
+		"description": {
+			"pl": "Holmes2 to skrypt stron internetowych z bazą nieruchomości, dla osób prywatnych lub agencji real estate",
+			"en": "Holmes2 is a real estate website for small or large real estate agencies"
 		}
 	},
 	{
-		"name" : "JOBNOTICE",
-		"url" : "jobnotice",
-		"description" : {
-			"pl" : "JobNotice to skrypt strony www z ogłoszeniami pracy dla pracodawców oraz pracowników",
-			"en" : "JobNotice is a website script with job advertisements for employers and employees"
+		"name": "JOBNOTICE",
+		"url": "jobnotice",
+		"description": {
+			"pl": "JobNotice to skrypt strony www z ogłoszeniami pracy dla pracodawców oraz pracowników",
+			"en": "JobNotice is a website script with job advertisements for employers and employees"
 		}
 	},
 	{
-		"name" : "CUADRO",
-		"url" : "cuadro",
-		"description" : {
-			"pl" : "CUADRO to uniwersalny skrypt dla stron internetowych z obrazkami, zdjęciami i filmami video",
-			"en" : "Cuadro is a script that allows you to create a website with pictures, photos, and movies"
+		"name": "CUADRO",
+		"url": "cuadro",
+		"description": {
+			"pl": "CUADRO to uniwersalny skrypt dla stron internetowych z obrazkami, zdjęciami i filmami video",
+			"en": "Cuadro is a script that allows you to create a website with pictures, photos, and movies"
 		}
 	},
 	{
-		"name" : "FESTA2",
-		"url" : "festa2",
-		"description" : {
-			"pl" : "Festa2 to nowoczesny skrypt umożliwiający stworzenie strony www z bazą miejsc noclegowych",
-			"en" : "Festa2 is a modern script that allows you to create a website with a database of accommodations"
-		}
-	},
-	{
-		"name" : "CORTA",
-		"url" : "corta",
-		"description" : {
-			"pl" : "Corta to skrypt strony www skracacza linków - zamienia długie adresy URL na krótkie i łatwe do zapamiętania",
-			"en" : "Corta is a script for a website URL shortener - it turns long URLs into short ones that are easy to remember"
+		"name": "FESTA2",
+		"url": "festa2",
+		"description": {
+			"pl": "Festa2 to nowoczesny skrypt umożliwiający stworzenie strony www z bazą miejsc noclegowych",
+			"en": "Festa2 is a modern script that allows you to create a website with a database of accommodations"
 		}
 	}
 ]

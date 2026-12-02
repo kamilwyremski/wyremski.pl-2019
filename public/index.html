@@ -117,8 +117,7 @@
               { "@type": "ListItem", "position": 4, "name": "Cuadro — Real Estate Portal Script", "url": "https://wyremski.pl/en/script/cuadro" },
               { "@type": "ListItem", "position": 5, "name": "Festa2 — Events & Directory Script", "url": "https://wyremski.pl/en/script/festa2" },
               { "@type": "ListItem", "position": 6, "name": "Holmes2 — Business Directory Script", "url": "https://wyremski.pl/en/script/holmes2" },
-              { "@type": "ListItem", "position": 7, "name": "Demoty2 — Meme & Viral Media Script", "url": "https://wyremski.pl/en/script/demoty2" },
-              { "@type": "ListItem", "position": 8, "name": "Corta — URL Shortener Script", "url": "https://wyremski.pl/en/script/corta" }
+              { "@type": "ListItem", "position": 7, "name": "Demoty2 — Meme & Viral Media Script", "url": "https://wyremski.pl/en/script/demoty2" }
             ]
           },
           {
@@ -138,7 +137,7 @@
               {
                 "@type": "Question",
                 "name": "What PHP scripts does Kamil Wyremski sell?",
-                "acceptedAnswer": { "@type": "Answer", "text": "Kamil Wyremski sells PHP scripts for classifieds (Notice3), automotive classifieds (Motonotice), job boards (Jobnotice), real estate portals (Cuadro), events and directories (Festa2, Holmes2), meme sites (Demoty2), and URL shorteners (Corta)." }
+                "acceptedAnswer": { "@type": "Answer", "text": "Kamil Wyremski sells PHP scripts for classifieds (Notice3), automotive classifieds (Motonotice), job boards (Jobnotice), real estate portals (Cuadro), events and directories (Festa2, Holmes2), meme sites (Demoty2) and more" }
               },
               {
                 "@type": "Question",
@@ -183,8 +182,7 @@
                 { name: 'Cuadro', description: 'Real estate portal script', url: 'https://wyremski.pl/en/script/cuadro', api: 'https://wyremski.pl/api/scripts/cuadro.json' },
                 { name: 'Festa2', description: 'Events & directory script', url: 'https://wyremski.pl/en/script/festa2', api: 'https://wyremski.pl/api/scripts/festa2.json' },
                 { name: 'Holmes2', description: 'Business directory script', url: 'https://wyremski.pl/en/script/holmes2', api: 'https://wyremski.pl/api/scripts/holmes2.json' },
-                { name: 'Demoty2', description: 'Meme & viral media script', url: 'https://wyremski.pl/en/script/demoty2', api: 'https://wyremski.pl/api/scripts/demoty2.json' },
-                { name: 'Corta', description: 'URL shortener script', url: 'https://wyremski.pl/en/script/corta', api: 'https://wyremski.pl/api/scripts/corta.json' }
+                { name: 'Demoty2', description: 'Meme & viral media script', url: 'https://wyremski.pl/en/script/demoty2', api: 'https://wyremski.pl/api/scripts/demoty2.json' }
               ]
             };
           });
@@ -199,8 +197,8 @@
           properties: {
             script: {
               type: 'string',
-              description: 'Script name slug: notice3, motonotice, jobnotice, cuadro, festa2, holmes2, demoty2, or corta',
-              enum: ['notice3', 'motonotice', 'jobnotice', 'cuadro', 'festa2', 'holmes2', 'demoty2', 'corta']
+              description: 'Script name slug: notice3, motonotice, jobnotice, cuadro, festa2, holmes2, demoty2',
+              enum: ['notice3', 'motonotice', 'jobnotice', 'cuadro', 'festa2', 'holmes2', 'demoty2']
             }
           },
           required: ['script']
@@ -256,7 +254,6 @@
         <li><a href="/en/script/festa2">Festa2</a> — Events and directory listing script for business directories and regional events.</li>
         <li><a href="/en/script/holmes2">Holmes2</a> — Business directory script with profiles, ratings, and map search.</li>
         <li><a href="/en/script/demoty2">Demoty2</a> — Meme and viral media site script with voting, comments, and moderation.</li>
-        <li><a href="/en/script/corta">Corta</a> — URL shortener script with analytics and click tracking.</li>
       </ul>
     </section>
 
