@@ -1,4 +1,4 @@
-@import "./../../assets/scss/_colors.scss";
+@use "./../../assets/scss/colors" as *;
 
 .error404 {
   background: $color-dark url("./../../assets/images/background_desk.webp")

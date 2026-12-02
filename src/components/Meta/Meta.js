@@ -1,5 +1,5 @@
 import { Component } from 'react';
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 import messages_pl from "./../../translations/pl.json";
 import messages_en from "./../../translations/en.json";
 

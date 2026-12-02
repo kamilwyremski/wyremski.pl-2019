@@ -1,4 +1,4 @@
-@import './../../assets/scss/_colors.scss';
+@use './../../assets/scss/colors' as *;
 
 .scripts{
 	max-width: 900px; margin: auto; padding: 50px 0 100px;

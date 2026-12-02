@@ -1,4 +1,4 @@
-@import './../../assets/scss/_colors.scss';
+@use './../../assets/scss/colors' as *;
 
 .preloader {
     background-color: #fff; padding: 200px 0; justify-content: center; align-items:center;

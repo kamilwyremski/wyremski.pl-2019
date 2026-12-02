@@ -104,6 +104,8 @@
   "script.language.title": "Language change module",
   "script.language.desc": "<p>Script has a built <strong>language change module</strong>. It allows the display pages in the selected language. One language can be active at a time.</p>{breakingLine}<p>In addition, the script allows you to add your own language. Because of that, you can use our script with any language you can imagine, so you can use any foreign domain. This will allow you to hit more customers around the world!</p>",
   "script.gallery": "Gallery",
+  "script.gallery.zoom_in": "Zoom in",
+  "script.gallery.zoom_out": "Zoom out",
   "script.demo.title": "Demo version of script",
   "script.demo.list": "You can see websites created by this script:",
   "script.buy": "Buy script",

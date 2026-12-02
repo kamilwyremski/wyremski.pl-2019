@@ -1,4 +1,4 @@
-@import "./../../assets/scss/_colors.scss";
+@use "./../../assets/scss/colors" as *;
 
 .home--header {
   background: #0e0e0e url("./../../assets/images/header.webp") no-repeat fixed

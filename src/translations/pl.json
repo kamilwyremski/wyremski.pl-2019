@@ -104,6 +104,8 @@
   "script.language.title": "Moduł zmiany języka",
   "script.language.desc": "<p>Skrypt posiada wbudowany <strong>moduł zmiany języka</strong>. Umożliwia on wyświetlanie strony w wybranym przez administratora języku. Naraz może być aktywny jeden język.</p>{breakingLine}<p>Oprócz tego skrypt umożliwia dodanie własnych języków. Dzięki temu możesz wykorzystać skrypt nie tylko na stronach polskojęzycznych, ale również tworząc stronę na zagranicznej domenie. Pozwoli Ci to dotrzeć do większej liczby odbiorców na całym świecie!</p>",
   "script.gallery": "Galeria",
+  "script.gallery.zoom_in": "Powiększ",
+  "script.gallery.zoom_out": "Pomniejsz",
   "script.demo.title": "Wersja DEMO skryptu",
   "script.demo.list": "Przykładowe strony stworzone na tym skrypcie:",
   "script.buy": "Kup skrypt",

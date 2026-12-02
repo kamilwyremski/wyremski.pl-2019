@@ -2,8 +2,9 @@
 import { useState, useEffect, useRef, useMemo } from "react";
 import { FormattedMessage, useIntl } from "react-intl";
 import { useParams } from "react-router-dom";
-import Lightbox from "react-18-image-lightbox";
-import "react-18-image-lightbox/style.css";
+import Lightbox from "yet-another-react-lightbox";
+import Zoom from "yet-another-react-lightbox/plugins/zoom";
+import "yet-another-react-lightbox/styles.css";
 import Transitions from "../../Transition";
 import Error404 from "./../Error404/Error404";
 import Preloader from "./../Preloader/Preloader.js";
@@ -79,6 +80,15 @@ const Script = ({ language, handleLanguage }) => {
       );
     });
   }, [script, script_name]);
+
+  const slides = useMemo(
+    () =>
+      images.map((src, index) => ({
+        src,
+        alt: script_name + " screenshot " + (index + 1),
+      })),
+    [images, script_name]
+  );
 
   const functions = script
     ? Array.from({ length: script.functions }, (_, index) => {
@@ -406,27 +416,21 @@ const Script = ({ language, handleLanguage }) => {
               </div>
             </div>
 
-            {lightboxIsOpen && (
-              <Lightbox
-                mainSrc={images[photoIndex]}
-                nextSrc={images[(photoIndex + 1) % images.length]}
-                prevSrc={
-                  images[(photoIndex + images.length - 1) % images.length]
-                }
-                onCloseRequest={() => setLightboxIsOpen(false)}
-                onMovePrevRequest={() =>
-                  setPhotoIndex(
-                    (prevIndex) =>
-                      (prevIndex + images.length - 1) % images.length
-                  )
-                }
-                onMoveNextRequest={() =>
-                  setPhotoIndex(
-                    (prevIndex) => (prevIndex + 1) % images.length
-                  )
-                }
-              />
-            )}
+            <Lightbox
+              open={lightboxIsOpen}
+              close={() => setLightboxIsOpen(false)}
+              slides={slides}
+              index={photoIndex}
+              plugins={[Zoom]}
+              zoom={{ maxZoomPixelRatio: 2 }}
+              labels={{
+                "Zoom in": intl.formatMessage({ id: "script.gallery.zoom_in" }),
+                "Zoom out": intl.formatMessage({ id: "script.gallery.zoom_out" }),
+              }}
+              on={{
+                view: ({ index }) => setPhotoIndex(index),
+              }}
+            />
 
             <div className="text-center container section">
               <div className="content">
