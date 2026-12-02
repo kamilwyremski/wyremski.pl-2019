@@ -19,7 +19,6 @@
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@fortawesome/react-fontawesome": "^3.5.0",
-    "autoprefixer": "^10.7.0",
     "framer-motion": "^14.14.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -41,10 +40,8 @@
   ],
   "devDependencies": {
     "@vitejs/plugin-react": "^5.2.0",
-    "prop-types": "^15.8.1",
     "react-snap": "^1.23.0",
     "sass": "^1.108.2",
-    "typescript": "^7.0.2",
     "vite": "^7.3.8",
     "vite-plugin-pwa": "^2.0.0",
     "workbox-build": "^7.4.1",
