@@ -6,7 +6,6 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faFacebookSquare,
   faLinkedin,
-  faXTwitter,
   faGithub,
   faHackerrank,
   faFreeCodeCamp,
@@ -146,16 +145,6 @@ const Footer = () => {
                 itemProp="sameAs"
               >
                 <FontAwesomeIcon icon={faStackOverflow} />
-              </a>
-
-              <a
-                href="https://x.com/kamil_wyremski"
-                aria-label={intl.formatMessage({ id: "footer.x" })}
-                target="_blank"
-                rel="noopener noreferrer"
-                itemProp="sameAs"
-              >
-                <FontAwesomeIcon icon={faXTwitter} />
               </a>
 
               <a

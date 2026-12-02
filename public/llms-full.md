@@ -77,4 +77,3 @@ Kamil Wyremski is based in Poland and has been building web applications since t
 - GitHub: https://github.com/kamilwyremski
 - LinkedIn: https://linkedin.com/in/kamil-wyremski
 - Facebook: https://www.facebook.com/wyremskipl/
-- X / Twitter: https://x.com/kamil_wyremski
