@@ -50,11 +50,6 @@ Kamil Wyremski is based in Poland and has been building web applications since t
 - Polish: https://wyremski.pl/skrypt/demoty2
 - Features: media upload (images/videos), voting and commenting, moderation panel, social sharing
 
-### Corta — URL Shortener Script
-- English: https://wyremski.pl/en/script/corta
-- Polish: https://wyremski.pl/skrypt/corta
-- Features: analytics, click tracking, custom short URLs
-
 ## Services
 
 - Custom PHP and React web application development

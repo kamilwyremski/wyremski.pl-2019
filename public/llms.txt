@@ -11,7 +11,6 @@
 - [Festa2](https://wyremski.pl/en/script/festa2): Events and directory listings script for business directories and regional events.
 - [Holmes2](https://wyremski.pl/en/script/holmes2): Business directory script with profiles, ratings, and map search.
 - [Demoty2](https://wyremski.pl/en/script/demoty2): Meme and viral media site script with voting, comments, and moderation.
-- [Corta](https://wyremski.pl/en/script/corta): URL shortener script with analytics and click tracking.
 
 ## Services
 

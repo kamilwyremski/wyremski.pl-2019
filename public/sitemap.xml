@@ -100,15 +100,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://wyremski.pl/skrypt/corta/</loc>
-    <lastmod>2026-08-06T00:00:00+00:00</lastmod>
-    <priority>0.64</priority>
-    <image:image>
-      <image:loc>https://wyremski.pl/upload/scripts/corta/corta.jpg</image:loc>
-      <image:title>Skrypt skracacza linków Corta - Kamil Wyremski</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://wyremski.pl/skrypt/jobnotice/</loc>
     <lastmod>2026-08-06T00:00:00+00:00</lastmod>
     <priority>0.64</priority>
@@ -182,15 +173,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://wyremski.pl/en/script/corta/</loc>
-    <lastmod>2026-08-06T00:00:00+00:00</lastmod>
-    <priority>0.51</priority>
-    <image:image>
-      <image:loc>https://wyremski.pl/upload/scripts/corta/corta.jpg</image:loc>
-      <image:title>Corta URL Shortener Script - Kamil Wyremski</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://wyremski.pl/en/script/jobnotice/</loc>
     <lastmod>2026-08-06T00:00:00+00:00</lastmod>
     <priority>0.51</priority>
@@ -199,5 +181,4 @@
       <image:title>Jobnotice Job Board Script - Kamil Wyremski</image:title>
     </image:image>
   </url>
-
 </urlset>

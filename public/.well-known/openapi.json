@@ -14,7 +14,10 @@
     }
   },
   "servers": [
-    { "url": "https://wyremski.pl", "description": "Production" }
+    {
+      "url": "https://wyremski.pl",
+      "description": "Production"
+    }
   ],
   "paths": {
     "/api/scripts/notice3.json": {
@@ -23,7 +26,16 @@
         "description": "Returns product data for Notice3, a PHP & Symfony classifieds portal script.",
         "operationId": "getNotice3",
         "responses": {
-          "200": { "description": "Product data", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Script" } } } }
+          "200": {
+            "description": "Product data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Script"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -31,49 +43,108 @@
       "get": {
         "summary": "Motonotice — Automotive Classifieds Script",
         "operationId": "getMotonotice",
-        "responses": { "200": { "description": "Product data", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Script" } } } } }
+        "responses": {
+          "200": {
+            "description": "Product data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Script"
+                }
+              }
+            }
+          }
+        }
       }
     },
     "/api/scripts/jobnotice.json": {
       "get": {
         "summary": "Jobnotice — Job Board Script",
         "operationId": "getJobnotice",
-        "responses": { "200": { "description": "Product data", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Script" } } } } }
+        "responses": {
+          "200": {
+            "description": "Product data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Script"
+                }
+              }
+            }
+          }
+        }
       }
     },
     "/api/scripts/cuadro.json": {
       "get": {
         "summary": "Cuadro — Real Estate Portal Script",
         "operationId": "getCuadro",
-        "responses": { "200": { "description": "Product data", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Script" } } } } }
+        "responses": {
+          "200": {
+            "description": "Product data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Script"
+                }
+              }
+            }
+          }
+        }
       }
     },
     "/api/scripts/festa2.json": {
       "get": {
         "summary": "Festa2 — Events & Directory Script",
         "operationId": "getFesta2",
-        "responses": { "200": { "description": "Product data", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Script" } } } } }
+        "responses": {
+          "200": {
+            "description": "Product data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Script"
+                }
+              }
+            }
+          }
+        }
       }
     },
     "/api/scripts/holmes2.json": {
       "get": {
         "summary": "Holmes2 — Business Directory Script",
         "operationId": "getHolmes2",
-        "responses": { "200": { "description": "Product data", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Script" } } } } }
+        "responses": {
+          "200": {
+            "description": "Product data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Script"
+                }
+              }
+            }
+          }
+        }
       }
     },
     "/api/scripts/demoty2.json": {
       "get": {
         "summary": "Demoty2 — Meme & Viral Media Script",
         "operationId": "getDemoty2",
-        "responses": { "200": { "description": "Product data", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Script" } } } } }
-      }
-    },
-    "/api/scripts/corta.json": {
-      "get": {
-        "summary": "Corta — URL Shortener Script",
-        "operationId": "getCorta",
-        "responses": { "200": { "description": "Product data", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Script" } } } } }
+        "responses": {
+          "200": {
+            "description": "Product data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Script"
+                }
+              }
+            }
+          }
+        }
       }
     }
   },
@@ -85,20 +156,38 @@
           "data": {
             "type": "object",
             "properties": {
-              "functions": { "type": "integer", "description": "Number of features" },
-              "buy_url": { "type": "string", "format": "uri", "description": "Purchase URL" },
-              "photos": { "type": "integer", "description": "Number of screenshots" }
+              "functions": {
+                "type": "integer",
+                "description": "Number of features"
+              },
+              "buy_url": {
+                "type": "string",
+                "format": "uri",
+                "description": "Purchase URL"
+              },
+              "photos": {
+                "type": "integer",
+                "description": "Number of screenshots"
+              }
             }
           },
-          "pl": { "$ref": "#/components/schemas/ScriptLang" },
-          "en": { "$ref": "#/components/schemas/ScriptLang" }
+          "pl": {
+            "$ref": "#/components/schemas/ScriptLang"
+          },
+          "en": {
+            "$ref": "#/components/schemas/ScriptLang"
+          }
         }
       },
       "ScriptLang": {
         "type": "object",
         "properties": {
-          "title": { "type": "string" },
-          "description": { "type": "string" }
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
         }
       }
     }
