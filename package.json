@@ -15,11 +15,10 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@fortawesome/fontawesome-svg-core": "^7.3.1",
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
     "@fortawesome/react-fontawesome": "^3.5.0",
-    "framer-motion": "^14.14.0",
+    "framer-motion": "^15.0.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-google-recaptcha": "^3.1.0",
@@ -44,13 +43,11 @@
     "sass": "^1.108.2",
     "vite": "^7.3.8",
     "vite-plugin-pwa": "^2.0.0",
-    "workbox-build": "^7.4.1",
     "workbox-core": "^7.4.1",
     "workbox-expiration": "^7.4.1",
     "workbox-precaching": "^7.4.1",
     "workbox-routing": "^7.4.1",
-    "workbox-strategies": "^7.4.1",
-    "workbox-window": "^7.4.1"
+    "workbox-strategies": "^7.4.1"
   },
   "overrides": {
     "minimist": "^1.2.8",
