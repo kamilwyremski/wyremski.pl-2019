@@ -7,7 +7,7 @@ import Zoom from "yet-another-react-lightbox/plugins/zoom";
 import "yet-another-react-lightbox/styles.css";
 import Transitions from "../../Transition";
 import Error404 from "./../Error404/Error404";
-import Preloader from "./../Preloader/Preloader.js";
+import Preloader from "./../Preloader/Preloader.jsx";
 
 import "./Script.scss";
 

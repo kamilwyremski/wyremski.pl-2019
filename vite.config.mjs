@@ -4,16 +4,6 @@ import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
   base: "/",
-  esbuild: {
-    loader: "jsx",
-    include: /src\/.*\.js$/,
-    exclude: [],
-  },
-  optimizeDeps: {
-    esbuildOptions: {
-      loader: { ".js": "jsx" },
-    },
-  },
   plugins: [
     react(),
     VitePWA({
@@ -32,7 +22,7 @@ export default defineConfig({
   build: {
     outDir: "build",
     target: "es2015",
-    rollupOptions: {
+    rolldownOptions: {
       output: {
         entryFileNames: "static/js/[name]-[hash].js",
         chunkFileNames: "static/js/[name]-[hash].js",

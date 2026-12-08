@@ -2,7 +2,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { useIntl, FormattedMessage } from "react-intl";
 import ReCAPTCHA from "react-google-recaptcha";
-import Preloader from "./../Preloader/Preloader.js";
+import Preloader from "./../Preloader/Preloader.jsx";
 import Transitions from "../../Transition";
 
 import "./Contact.scss";
