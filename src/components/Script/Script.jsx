@@ -430,6 +430,7 @@ const Script = ({ language, handleLanguage }) => {
               on={{
                 view: ({ index }) => setPhotoIndex(index),
               }}
+              controller={{ closeOnBackdropClick: true }}
             />
 
             <div className="text-center container section">

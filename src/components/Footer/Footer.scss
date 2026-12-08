@@ -29,12 +29,15 @@
 
 .footer--social {
   font-size: 2em;
-  max-width: 260px;
   margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  width: fit-content;
 }
 
 .footer--social a {
-  margin: 15px;
+  margin: 0;
 }
 
 .footer--bottom {

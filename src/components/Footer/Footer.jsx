@@ -28,23 +28,18 @@ const Footer = () => {
       <footer className="footer">
         <div className="container d-flex">
           <div className="footer--top">
-            <FormattedMessage
-              id="footer.text"
-              values={{
-                p: (chunks) => <p key={chunks}>{chunks}</p>,
-                a: (chunks) => (
-                  <a
-                    href="https://sklep.itworksbetter.net/"
-                    title="IT Works Better"
-                    target="_blank"
-                    rel="nofollow noopener noreferrer"
-                    key={chunks}
-                  >
-                    {chunks}
-                  </a>
-                ),
-              }}
-            />
+            <p>IT Works Better Kamil Wyremski</p>
+            <p>NIP: 7891708358</p>
+            <p>
+              <a
+                href="https://sklep.itworksbetter.net/"
+                title={intl.formatMessage({ id: "footer.shop" })}
+                target="_blank"
+                rel="nofollow noopener noreferrer"
+              >
+                <FontAwesomeIcon icon={faShoppingBasket} /> IT Works Better
+              </a>
+            </p>
           </div>
 
           <div className="footer--top text-center">
@@ -55,6 +50,16 @@ const Footer = () => {
                 title={intl.formatMessage({ id: "footer.write_to_me" })}
               >
                 kamil@wyremski.pl
+              </a>
+            </p>
+
+            <p>
+              <a
+                href="https://blog.wyremski.pl"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FormattedMessage id="footer.blog" />
               </a>
             </p>
 
