@@ -31,6 +31,11 @@ class App extends Component {
   }
 
   componentDidMount() {
+    console.info(
+      "%cKamil Wyremski\n%cFull Stack Web Developer",
+      "font-family: Montserrat, sans-serif; font-size: 24px; font-weight: bold;",
+      "font-family: Montserrat, sans-serif; font-size: 14px;"
+    );
     window.addEventListener("scroll", this.doAnimations);
     this.doAnimations();
   }
@@ -163,12 +168,6 @@ class App extends Component {
   }
 
   render() {
-    console.info(
-      "%cKamil Wyremski\n%cFull Stack Web Developer",
-      "font-family: Montserrat, sans-serif; font-size: 24px; font-weight: bold;",
-      "font-family: Montserrat, sans-serif; font-size: 14px;"
-    );
-
     return (
       <IntlProvider
         locale={this.state.language}
